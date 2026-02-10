@@ -1,2 +1,19 @@
 # AddressBook
 The Address Book project is a simple yet practical application designed to store, organize, and manage contact information. It serves as a digital directory where users can add, update, search, and delete personal or professional contacts.
+The contact.h file defines the data structures and function prototypes used in the Address Book project. It provides the blueprint for managing contacts and ensures modularity by separating declarations from implementation
+The Address Book project is a menu-driven C application that allows users to efficiently manage contact information. It provides a digital record of people’s details such as names, phone numbers, and email addresses, with options to add, search, edit, delete, display, and save entries.
+The create_contact function is responsible for adding new contacts into the address book. It interacts with the user to collect validated details (name, phone number, and email ID) and stores them in the AddressBook structure.
+The my_validname function validates whether a given string is a proper name consisting only of alphabetic characters (uppercase or lowercase) and spaces. It ensures that no digits, symbols, or special characters are included in the name.
+The my_validnum function validates whether a given string is a proper phone number according to specific rules. It ensures that only valid, 10-digit mobile numbers are accepted into the Address Book.
+The uniq_num function checks whether a given phone number already exists in the Address Book. It prevents duplicate entries by comparing the new number against all previously stored contacts.
+The my_validID function validates whether a given string is a proper Email ID according to specific rules. It ensures that only correctly formatted, lowercase, alphanumeric email addresses ending with .com are accepted.
+The uniq_ID function checks whether a given Email ID already exists in the Address Book. It prevents duplicate entries by comparing the new email against all previously stored contacts.
+The list_contacts function displays all the contacts stored in the Address Book in a formatted table. It provides a neat, visually appealing way to view the list of contacts with their details.
+The search_contacts function allows users to find contacts in the Address Book by different criteria. It provides a menu-driven interface for searching by name, phone number, or email ID.
+The edit_contact function allows users to modify existing contact details in the Address Book. It provides a menu-driven interface to search for a contact by name, phone number, or email ID, and then update the chosen field with validated input.
+The search_name function allows users to search for contacts by name within the Address Book. It validates the input name, performs a case-insensitive search, and stores the matching results for later display.
+The search_phone function allows users to search for contacts by phone number within the Address Book. It validates the input number and performs a substring search to find matches
+The search_ID function allows users to search for contacts by Email ID within the Address Book. It validates the input email, performs a substring search, and stores the matching results for later display.
+The delete_contact function allows users to remove existing contacts from the Address Book. It provides a menu-driven interface to search for a contact by name, phone number, or email ID, and then confirm deletion
+The save_contacts function is responsible for sorting and saving all contacts from the Address Book into a file (data.txt). It ensures that the data is stored in a consistent, organized format for future retrieval.
+The swap function is used during contact deletion to maintain the integrity of the Address Book. Instead of leaving a gap when a contact is removed, it replaces the deleted entry with the last contact in the list and then decreases the total count.
